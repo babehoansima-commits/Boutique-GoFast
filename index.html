@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GoFast - Boutique en Ligne</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">GoFast</div>
+            
+            <!-- Menu Desktop -->
+            <nav class="nav nav-desktop">
+                <a href="#accueil" class="nav-link">Accueil</a>
+                <a href="#masques" class="nav-link">Masques</a>
+                <a href="#accessoires" class="nav-link">Accessoires</a>
+                <a href="#tapis" class="nav-link">Tapis</a>
+                <a href="#sacs" class="nav-link">Sacs</a>
+            </nav>
+
+            <!-- Panier + Menu Hamburger -->
+            <div class="header-actions">
+                <div class="cart-icon" id="cartIcon">
+                    🛒 <span class="cart-count">0</span>
+                </div>
+                
+                <!-- Menu Hamburger -->
+                <button class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Menu Mobile -->
+        <nav class="nav-mobile" id="navMobile">
+            <a href="#accueil" class="nav-link">Accueil</a>
+            <a href="#masques" class="nav-link">Masques</a>
+            <a href="#accessoires" class="nav-link">Accessoires</a>
+            <a href="#tapis" class="nav-link">Tapis</a>
+            <a href="#sacs" class="nav-link">Sacs</a>
+        </nav>
+    </header>
+
+    <!-- Panier -->
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h2>Votre Panier</h2>
+            <button class="close-cart" id="closeCart">&times;</button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <!-- Les articles du panier apparaîtront ici -->
+        </div>
+        <div class="cart-total">
+            Total: <span id="cartTotal">0</span>$
+        </div>
+        <button class="whatsapp-btn" id="whatsappBtn">
+            Commander via WhatsApp
+        </button>
+    </div>
+
+    <!-- Overlay pour le panier -->
+    <div class="overlay" id="overlay"></div>
+
+    <!-- Sections Produits -->
+    <main>
+        <!-- Hero Section -->
+        <section id="accueil" class="hero">
+            <div class="hero-content">
+                <h1>GoFast - Style & Innovation</h1>
+                <p>Découvrez nos produits tendance aux meilleurs prix</p>
+                <a href="#masques" class="cta-button">Voir le Produit Star</a>
+            </div>
+        </section>
+
+        <!-- Section Masques -->
+        <section id="masques" class="products-section">
+            <div class="container">
+                <h2>Masques Électroniques</h2>
+                <div class="products-grid">
+                    <!-- Produit Star -->
+                    <div class="product-card featured">
+                        <div class="featured-badge">POPULAIRE</div>
+                        <img src="masque.jpg" alt="Masque Électronique" class="product-image">
+                        <h3>Masque Électronique Visage</h3>
+                        <p class="product-price">30$</p>
+                        <button class="add-to-cart" data-id="1" data-name="Masque Électronique Visage" data-price="30" data-image="https://via.placeholder.com/300x300/2d2d2d/ffffff?text=Masque+Electronique">
+                            Ajouter au Panier
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Accessoires -->
+        <section id="accessoires" class="products-section">
+            <div class="container">
+                <h2>Accessoires Homme</h2>
+                <div class="products-grid">
+                    <!-- Bracelet -->
+                    <div class="product-card">
+                        <img src="bracelet.jpg" alt="Bracelet Homme" class="product-image">
+                        <h3>Bracelet Homme</h3>
+                        <p class="product-price">6$</p>
+                        <button class="add-to-cart" data-id="2" data-name="Bracelet Homme" data-price="6" data-image="https://via.placeholder.com/300x300/2d2d2d/ffffff?text=Bracelet">
+                            Ajouter au Panier
+                        </button>
+                    </div>
+                    <!-- Collier -->
+                    <div class="product-card">
+                        <img src="collier.jpg" alt="Collier Homme" class="product-image">
+                        <h3>Collier Homme</h3>
+                        <p class="product-price">10$</p>
+                        <button class="add-to-cart" data-id="3" data-name="Collier Homme" data-price="10" data-image="https://via.placeholder.com/300x300/2d2d2d/ffffff?text=Collier">
+                            Ajouter au Panier
+                        </button>
+                    </div>
+                    <!-- Bague -->
+                    <div class="product-card">
+                        <img src="bague.jpg" alt="Bague Homme" class="product-image">
+                        <h3>Bague Homme</h3>
+                        <p class="product-price">10$</p>
+                        <button class="add-to-cart" data-id="4" data-name="Bague Homme" data-price="10" data-image="https://via.placeholder.com/300x300/2d2d2d/ffffff?text=Bague">
+                            Ajouter au Panier
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Tapis -->
+        <section id="tapis" class="products-section">
+            <div class="container">
+                <h2>Tapis</h2>
+                <div class="products-grid">
+                    <!-- Tapis -->
+                    <div class="product-card">
+                        <img src="tapis.jpg" alt="Tapis Premium" class="product-image">
+                        <h3>Tapis Premium</h3>
+                        <p class="product-price">80$</p>
+                        <button class="add-to-cart" data-id="5" data-name="Tapis Premium" data-price="80" data-image="https://via.placeholder.com/300x300/2d2d2d/ffffff?text=Tapis+Premium">
+                            Ajouter au Panier
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Sacs -->
+        <section id="sacs" class="products-section">
+            <div class="container">
+                <h2>Sacs Filles</h2>
+                <div class="products-grid">
+                    <!-- Sac -->
+                    <div class="product-card">
+                        <img src="sac.jpg" alt="Sac Tendance" class="product-image">
+                        <h3>Sac Tendance</h3>
+                        <p class="product-price">10$</p>
+                        <button class="add-to-cart" data-id="6" data-name="Sac Tendance" data-price="10" data-image="https://via.placeholder.com/300x300/2d2d2d/ffffff?text=Sac+Tendance">
+                            Ajouter au Panier
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p> 2025 GoFast.Site réalisé par ABJ smart line. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
